@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**ali-azure/ali-azure** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Ali**, building practical Azure engineering & cloud security solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Project
+
+### [Azure 100 Day Cloud Engineering & Security Challenge](https://github.com/ali-azure/azure-100-day-challenge)
+
+Building 100 hands-on Azure implementation projects covering administration, networking, identity, security, governance, automation, monitoring and incident response using live Azure environments.
+
+---
+
+## 🛠 Technologies
+
+**Azure** • **Microsoft Entra ID** • **PowerShell** • **Azure CLI** • **ARM Templates** • **Azure Policy** • **Azure RBAC** • **Azure Monitor** • **Microsoft Sentinel** • **Defender for Cloud**
+
+---
+
+## 📫 Connect
+
+📍 London, United Kingdom
+
+💼 LinkedIn: https://www.linkedin.com/in/ali-as-aden
