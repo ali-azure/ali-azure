@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm **Ali**, building practical Azure engineering & cloud security solutions.
+I'm **Ali**, documenting practical Azure engineering & cloud security solutions through hands-on implementation projects.
 
 ---
 
@@ -14,7 +14,7 @@ Building 100 hands-on Azure implementation projects covering administration, net
 
 ## 🛠 Technologies
 
-**Azure** • **Microsoft Entra ID** • **PowerShell** • **Azure CLI** • **ARM Templates** • **Azure Policy** • **Azure RBAC** • **Azure Monitor** • **Microsoft Sentinel** • **Defender for Cloud**
+Azure • Microsoft Entra ID • PowerShell • Azure CLI • ARM Templates • Azure Policy • Azure RBAC • Azure Monitor • Microsoft Sentinel • Defender for Cloud
 
 ---
 
@@ -22,4 +22,4 @@ Building 100 hands-on Azure implementation projects covering administration, net
 
 📍 London, United Kingdom
 
-💼 LinkedIn: https://www.linkedin.com/in/ali-as-aden
+💼 **LinkedIn:** [linkedin.com/in/ali-as-aden](https://www.linkedin.com/in/ali-as-aden)
